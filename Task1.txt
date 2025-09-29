@@ -1,0 +1,31 @@
+nmap -Pn 192.168.209.179 -p 1-65535   
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-09-29 08:33 EDT
+Nmap scan report for 192.168.209.179
+Host is up (0.013s latency).
+Not shown: 65513 filtered tcp ports (no-response)
+PORT      STATE  SERVICE
+135/tcp   open   msrpc
+137/tcp   closed netbios-ns
+139/tcp   open   netbios-ssn
+445/tcp   open   microsoft-ds
+3306/tcp  open   mysql
+4343/tcp  open   unicall
+4449/tcp  open   privatewire
+5040/tcp  open   unknown
+5141/tcp  open   unknown
+7680/tcp  open   pando-pub
+22912/tcp open   unknown
+33060/tcp open   mysqlx
+37245/tcp open   unknown
+46760/tcp open   unknown
+49664/tcp open   unknown
+49665/tcp open   unknown
+49666/tcp open   unknown
+49667/tcp open   unknown
+49668/tcp open   unknown
+49672/tcp open   unknown
+49687/tcp open   unknown
+58995/tcp open   unknown
+
+Nmap done: 1 IP address (1 host up) scanned in 115.06 seconds
+                                                         
